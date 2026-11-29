@@ -6,13 +6,25 @@
     <description>One rare Diablo 2 collector's item every day.</description>
     <language>en</language>
     <atom:link href="https://d2itemoftheday.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 28 Nov 2026 07:39:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:16:45 +0000</lastBuildDate>
     <ttl>720</ttl>
     <image>
       <url>https://d2itemoftheday.com/img/og-card.png</url>
       <title>D2 Item of the Day</title>
       <link>https://d2itemoftheday.com/</link>
     </image>
+    <item>
+      <title>Storm Needle</title>
+      <link>https://d2itemoftheday.com/?item=storm-needle</link>
+      <guid isPermaLink="false">https://d2itemoftheday.com/2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[
+<p><img src="https://d2itemoftheday.com/img/rare-bow.png" alt=""></p>
+<p><strong>Storm Needle</strong><br><em>hacked 435 ED bow</em></p>
+<p>Rarity: Mythic</p>
+<p>Four hundred thirty five percent enhanced damage on a bow that calls itself rare. The highest a single legitimate roll reaches is three hundred, and it cannot pair that with this many other lines. The numbers sit just past what the game allows, which is the signature of an item edited to look like a lucky drop instead of an obvious fake.</p>
+      ]]></description>
+    </item>
     <item>
       <title>Constricting Ring</title>
       <link>https://d2itemoftheday.com/?item=constricting-ring</link>
@@ -83,18 +95,6 @@
 <p><strong>Eth Sandstorm Trek</strong><br><em>eth Treks</em></p>
 <p>Rarity: Rare</p>
 <p>Treks are cheap. Everyone has a pair, which is exactly why the good ones hide in plain sight. The chase is an ethereal pair with maxed strength and vitality. Ethereal usually means an item wears out and dies, but Sandstorm Trek repairs itself, so the ethereal version keeps its boosted defense forever and never breaks. The same boots most players vendor, except this one is worth a pile of runes.</p>
-      ]]></description>
-    </item>
-    <item>
-      <title>Zod Rune</title>
-      <link>https://d2itemoftheday.com/?item=kano-zod</link>
-      <guid isPermaLink="false">https://d2itemoftheday.com/2026-11-22</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[
-<p><img src="https://d2itemoftheday.com/img/zod-rune.png" alt=""></p>
-<p><strong>Zod Rune</strong><br><em>the rune Kano vendored</em></p>
-<p>Rarity: Mythic</p>
-<p>The Zod is the rarest rune in the game and the only thing that saves an ethereal item, because it makes anything indestructible. It is also the punchline to one of the best drop stories Diablo 2 has produced. In 2024 a speedrunner hit a Zod, a one in nearly three million drop, deep into a world-record run, and walked to the nearest vendor to sell it for pocket change on purpose.</p>
       ]]></description>
     </item>
   </channel>
