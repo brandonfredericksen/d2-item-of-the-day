@@ -6,13 +6,25 @@
     <description>One rare Diablo 2 collector's item every day.</description>
     <language>en</language>
     <atom:link href="https://d2itemoftheday.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 29 Nov 2026 07:16:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:07:09 +0000</lastBuildDate>
     <ttl>720</ttl>
     <image>
       <url>https://d2itemoftheday.com/img/og-card.png</url>
       <title>D2 Item of the Day</title>
       <link>https://d2itemoftheday.com/</link>
     </image>
+    <item>
+      <title>Wraith Crack</title>
+      <link>https://d2itemoftheday.com/?item=wraith-crack</link>
+      <guid isPermaLink="false">https://d2itemoftheday.com/2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[
+<p><img src="https://d2itemoftheday.com/img/legendary-mallet.png" alt=""></p>
+<p><strong>Wraith Crack</strong><br><em>the six-figure rare</em></p>
+<p>Rarity: Mythic</p>
+<p>Every line here is legitimate, and that is the point. A rare that rolled near the ceiling on everything at once: two hundred ninety one enhanced damage just under the cap, forty attack speed, forty deadly strike from the two Lo runes, all on an ethereal fast mace. Nothing unique or runeword beats it for a straight melee build. The odds of the game rolling one item this well are almost none, which is why it became the most famous rare in the game.</p>
+      ]]></description>
+    </item>
     <item>
       <title>Storm Needle</title>
       <link>https://d2itemoftheday.com/?item=storm-needle</link>
@@ -83,18 +95,6 @@
 <p><strong>White Ring</strong><br><em>hacked absorb ring</em></p>
 <p>Rarity: Mythic</p>
 <p>A plain white ring with no name and no requirements, carrying the best absorb in the game three times over. Ninety six percent taken off fire, lightning and cold at once, with a hundred faster run and a hundred attack speed alongside. No legitimate ring rolls any of this. On the old realms a White Ring made a dueler nearly immune to elements, which is exactly why it was contraband gold.</p>
-      ]]></description>
-    </item>
-    <item>
-      <title>Eth Sandstorm Trek</title>
-      <link>https://d2itemoftheday.com/?item=eth-sandstorm-trek</link>
-      <guid isPermaLink="false">https://d2itemoftheday.com/2026-11-23</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[
-<p><img src="https://d2itemoftheday.com/img/sandstorm-trek.png" alt=""></p>
-<p><strong>Eth Sandstorm Trek</strong><br><em>eth Treks</em></p>
-<p>Rarity: Rare</p>
-<p>Treks are cheap. Everyone has a pair, which is exactly why the good ones hide in plain sight. The chase is an ethereal pair with maxed strength and vitality. Ethereal usually means an item wears out and dies, but Sandstorm Trek repairs itself, so the ethereal version keeps its boosted defense forever and never breaks. The same boots most players vendor, except this one is worth a pile of runes.</p>
       ]]></description>
     </item>
   </channel>
