@@ -6,13 +6,25 @@
     <description>One rare Diablo 2 collector's item every day.</description>
     <language>en</language>
     <atom:link href="https://d2itemoftheday.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 30 Nov 2026 08:07:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 15:58:17 +0000</lastBuildDate>
     <ttl>720</ttl>
     <image>
       <url>https://d2itemoftheday.com/img/og-card.png</url>
       <title>D2 Item of the Day</title>
       <link>https://d2itemoftheday.com/</link>
     </image>
+    <item>
+      <title>1.08 Valkyrie Wing</title>
+      <link>https://d2itemoftheday.com/?item=valkyrie-wing-08</link>
+      <guid isPermaLink="false">https://d2itemoftheday.com/2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[
+<p><img src="https://d2itemoftheday.com/img/winged-helm.png" alt=""></p>
+<p><strong>1.08 Valkyrie Wing</strong><br><em>four 30% speed mods</em></p>
+<p>Rarity: Very Rare</p>
+<p>The Valkyrie Wing that drops today gives run speed and amazon skills. This one, from patch 1.08, gave every speed bonus in the game at once. Thirty faster run, thirty attack speed, thirty faster cast, thirty faster hit recovery, all on one helm any class could wear. Nothing since has stacked four speed mods on a single item. It was too good, so it was rewritten.</p>
+      ]]></description>
+    </item>
     <item>
       <title>Wraith Crack</title>
       <link>https://d2itemoftheday.com/?item=wraith-crack</link>
@@ -83,18 +95,6 @@
 <p><strong>Hellfire Torch</strong><br><em>legacy Torch (25% Firestorm)</em></p>
 <p>Rarity: Mythic</p>
 <p>Everyone knows the Hellfire Torch. Almost nobody has seen this one. The current Torch casts Firestorm five percent of the time. The old one cast it twenty-five. Five times the fire, on a charm that was already an endgame staple. It stopped dropping in this form, so every 25 percent Torch is a survivor from before the nerf.</p>
-      ]]></description>
-    </item>
-    <item>
-      <title>White Ring</title>
-      <link>https://d2itemoftheday.com/?item=white-ring</link>
-      <guid isPermaLink="false">https://d2itemoftheday.com/2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[
-<p><img src="https://d2itemoftheday.com/img/ring.png" alt=""></p>
-<p><strong>White Ring</strong><br><em>hacked absorb ring</em></p>
-<p>Rarity: Mythic</p>
-<p>A plain white ring with no name and no requirements, carrying the best absorb in the game three times over. Ninety six percent taken off fire, lightning and cold at once, with a hundred faster run and a hundred attack speed alongside. No legitimate ring rolls any of this. On the old realms a White Ring made a dueler nearly immune to elements, which is exactly why it was contraband gold.</p>
       ]]></description>
     </item>
   </channel>
