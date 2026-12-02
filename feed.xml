@@ -6,13 +6,25 @@
     <description>One rare Diablo 2 collector's item every day.</description>
     <language>en</language>
     <atom:link href="https://d2itemoftheday.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 01 Dec 2026 15:58:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:35:54 +0000</lastBuildDate>
     <ttl>720</ttl>
     <image>
       <url>https://d2itemoftheday.com/img/og-card.png</url>
       <title>D2 Item of the Day</title>
       <link>https://d2itemoftheday.com/</link>
     </image>
+    <item>
+      <title>Jeweler&apos;s Monarch of Deflecting</title>
+      <link>https://d2itemoftheday.com/?item=jmod</link>
+      <guid isPermaLink="false">https://d2itemoftheday.com/2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[
+<p><img src="https://d2itemoftheday.com/img/monarch.png" alt=""></p>
+<p><strong>Jeweler&apos;s Monarch of Deflecting</strong><br><em>JMOD</em></p>
+<p>Rarity: Very Rare</p>
+<p>A blue shield that trades for a dozen high runes. It is not a runeword base, it is better than one. Four sockets, thirty faster block, twenty increased block, all on a light shield anyone can carry. You fill the sockets yourself, usually with Rainbow Facets, and get a max-block shield tuned to your build that no plain runeword can match. Lightning javazons in particular hunt these. It looks like vendor trash and gambles for a fortune.</p>
+      ]]></description>
+    </item>
     <item>
       <title>1.08 Valkyrie Wing</title>
       <link>https://d2itemoftheday.com/?item=valkyrie-wing-08</link>
@@ -83,18 +95,6 @@
 <p><strong>Volcanic Eldritch Orb</strong><br><em>fire sorc caster orb</em></p>
 <p>Rarity: Very Rare</p>
 <p>A fire sorceress dream stacked onto one blue orb. Three to the whole fire tree, three more to Fire Mastery, three more to Enchant, and two open sockets on top. Sorceress orbs roll hidden skill bonuses, and hitting three useful ones at once is what separates a fortune from a vendor sale. Drop two facets in and the fire damage climbs again.</p>
-      ]]></description>
-    </item>
-    <item>
-      <title>Hellfire Torch</title>
-      <link>https://d2itemoftheday.com/?item=legacy-hellfire-torch</link>
-      <guid isPermaLink="false">https://d2itemoftheday.com/2026-11-25</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[
-<p><img src="https://d2itemoftheday.com/img/uniques/legacy-hellfire-torch.webp" alt=""></p>
-<p><strong>Hellfire Torch</strong><br><em>legacy Torch (25% Firestorm)</em></p>
-<p>Rarity: Mythic</p>
-<p>Everyone knows the Hellfire Torch. Almost nobody has seen this one. The current Torch casts Firestorm five percent of the time. The old one cast it twenty-five. Five times the fire, on a charm that was already an endgame staple. It stopped dropping in this form, so every 25 percent Torch is a survivor from before the nerf.</p>
       ]]></description>
     </item>
   </channel>
